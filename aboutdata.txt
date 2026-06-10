@@ -1,0 +1,53 @@
+
+Breast Cancer Wisconsin (Diagnostic) Dataset
+
+Biopsy features for classification of 569 malignant (cancer) and benign (not cancer) breast masses. Features were computationally extracted from digital images of fine needle aspirate biopsy slides. Features correspond to properties of cell nuclei, such as size, shape and regularity. The mean, standard error, and worst value of each of 10 nuclear parameters is reported for a total of 30 features.
+
+Attribute Details
+
+x.radius_mean				 - Mean radius of the tumor cells
+x.radius_mean				 - Mean radius of the tumor cells
+x.texture_mean				 - Mean texture of the tumor cells
+x.perimeter_mean			 - Mean perimeter of the tumor cells
+x.area_mean					 - Mean area of the tumor cells
+x.smoothness_mean			 - Mean smoothness of the tumor cells
+x.compactness_mean			 - Mean compactness of the tumor cells
+x.concavity_mean			 - Mean concavity of the tumor cells
+x.concave_points_mean		 - Mean number of concave portions of the contour of the tumor cells
+x.symmetry_mean				 - Mean symmetry of the tumor cells
+x.fractal_dimension_mean	 - Mean "coastline approximation" of the tumor cells
+x.radius_se					 - Standard error of the radius of the tumor cells
+x.texture_se				 - Standard error of the texture of the tumor cells
+x.perimeter_se				 - Standard error of the perimeter of the tumor cells
+x.area_se					 - Standard error of the area of the tumor cells
+x.smoothness_se				 - Standard error of the smoothness of the tumor cells
+x.compactness_se			 - Standard error of the compactness of the tumor cells
+x.concavity_se				 - Standard error of the concavity of the tumor cells
+x.concave_points_se			 - Standard error of the number of concave portions of the contour of the tumor cells
+x.symmetry_se				 - Standard error of the symmetry of the tumor cells
+x.fractal_dimension_se		 - Standard error of the "coastline approximation" of the tumor cells
+x.radius_worst				 - Worst (largest) radius of the tumor cells
+x.texture_worst				 - Worst (most severe) texture of the tumor cells
+x.perimeter_worst			 - Worst (largest) perimeter of the tumor cells
+x.area_worst				 - Worst (largest) area of the tumor cells
+x.smoothness_worst			 - Worst (most severe) smoothness of the tumor cells
+x.compactness_worst			 - Worst (most severe) compactness of the tumor cells
+x.concavity_worst			 - Worst (most severe) concavity of the tumor cells
+x.concave_points_worst		 - Worst (most severe) number of concave portions of the contour of the tumor cells
+x.symmetry_worst			 - Worst (most severe) symmetry of the tumor cells
+x.fractal_dimension_worst	 - Worst (most severe) "coastline approximation" of the tumor cells
+y							 - target
+
+Details (Important)
+y - The outcomes. A factor with two levels denoting whether a mass is malignant ("M") or benign ("B").
+x - The predictors. A matrix with the mean, standard error and worst value of each of 10 nuclear measurements on the slide, for 30 total features per biopsy -
+radius - Nucleus radius (mean of distances from center to points on perimeter).
+texture - Nucleus texture (standard deviation of grayscale values).
+perimeter - Nucleus perimeter.
+area - Nucleus area.
+smoothness - Nucleus smoothness (local variation in radius lengths).
+compactness - Nucleus compactness (perimeter^2/area - 1).
+concavity - Nucleus concavity (severity of concave portions of the contour).
+concave_pts - Number of concave portions of the nucleus contour.
+symmetry - Nucleus symmetry.
+fractal_dim - Nucleus fractal dimension ("coastline approximation" -1).
